@@ -5,8 +5,16 @@ this is for version 3
 
 This is for version1 Branch1
 
+<<<<<<< HEAD
 Git is a opensource  version control system
 
 Git is developed by Linux 
 
 Github is a cloud hosting software
+=======
+This is for the 4th version
+
+Git is a open source version control system
+
+Git is developed by Linux
+>>>>>>> ff31d54ff535c09b5d9de05850349d18c6776875
